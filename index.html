@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Photographs and journal entries of Major Dr. Henry Edward Hamilton documenting the 25th Evacuation Hospital, 1942–1945.">
+  <title>Home | HEH 25th Photo Album &amp; Journal</title>
+  <link rel="preconnect" href="https://static.wixstatic.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap">
+  <style>
+    :root { --ink:#111; --yellow:#fff76b; --line:#b5b5b5; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#fff; color:var(--ink); font-family:Poppins, "Century Gothic", Arial, sans-serif; font-weight:300; }
+    a { color:inherit; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #655500; outline-offset:4px; }
+    .skip { position:absolute; left:12px; top:-100px; background:white; padding:10px; z-index:20; }
+    .skip:focus { top:12px; }
+    header { position:sticky; top:0; z-index:10; background:white; padding:3px 24px 0; text-align:center; }
+    .brand { display:inline-block; font-size:19px; font-weight:500; text-decoration:none; margin:0 0 5px; }
+    nav { max-width:1228px; margin:auto; border-bottom:1px solid #111; }
+    nav ul { list-style:none; padding:0; margin:0; display:flex; align-items:center; justify-content:center; flex-wrap:wrap; }
+    nav li { position:relative; }
+    nav a, nav summary { display:block; padding:9px 14px; text-decoration:none; font-size:15px; font-weight:400; cursor:pointer; }
+    nav a:hover, nav summary:hover { background:#f4f4f4; }
+    nav [aria-current="page"] { color:#555; }
+    nav summary { list-style:none; }
+    nav summary::-webkit-details-marker { display:none; }
+    nav summary::after { content:" ▾"; font-size:11px; }
+    .dropdown { position:absolute; left:0; top:100%; min-width:250px; background:#fff; border:1px solid #aaa; box-shadow:0 5px 12px #0002; text-align:left; }
+    .dropdown a { font-size:14px; }
+    main { max-width:980px; margin:auto; padding:12px 10px 32px; }
+    .intro { font-size:clamp(21px, 3vw, 30px); font-weight:300; line-height:1.32; text-align:center; margin:0 0 14px; }
+    h1,h2,h3 { font-weight:500; line-height:1.28; margin:0; text-align:center; }
+    h1,h2 { font-size:clamp(23px, 3vw, 30px); }
+    .feature-row { display:grid; grid-template-columns:repeat(2,minmax(0,420px)); justify-content:space-between; gap:48px; margin:42px auto 0; max-width:920px; padding-bottom:47px; border-bottom:2px solid var(--line); }
+    .feature { display:flex; flex-direction:column; align-items:center; gap:10px; }
+    .feature h2 { margin-bottom:0; }
+    .feature .description { flex:1; text-align:left; font-size:20px; line-height:1.4; width:100%; }
+    .description p { margin:14px 0 26px; }
+    .photo-link { display:block; max-width:100%; }
+    .photo-link img { display:block; max-width:100%; height:auto; }
+    .photo-link:hover img { opacity:.9; }
+    .feature .photo-link { width:100%; }
+    .feature .photo-link img { width:100%; aspect-ratio:420/313; object-fit:cover; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:51px; min-width:160px; padding:12px 21px; background:var(--yellow); border-radius:99px; text-decoration:none; font-weight:400; font-size:14px; }
+    .button:hover { background:#f3e756; }
+    .feature .button { margin-top:auto; letter-spacing:1px; }
+    .feature img + * { margin-top:10px; }
+    .feature .photo-link + .button { margin-top:17px; }
+    .feature-row + .feature-row { margin-top:65px; }
+    #topics { scroll-margin-top:100px; margin-top:42px; }
+    #topics > h2 { margin-bottom:15px; }
+    .topics-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px 6px; }
+    .topic { border:1px solid #222; border-radius:12px; padding:12px 5px 9px; text-align:center; display:flex; flex-direction:column; align-items:center; min-height:600px; }
+    .topic h3 { font-size:clamp(20px, 2.4vw, 28px); }
+    .topic .topic-description { font-size:17px; font-weight:400; line-height:1.35; margin:12px 6px; min-height:48px; }
+    .topic .photo-link { margin-top:auto; margin-bottom:20px; width:min(255px, 100%); }
+    .topic img { width:100%; aspect-ratio:255/335; object-fit:cover; }
+    .topic .button { margin-bottom:0; }
+    .references { text-align:center; margin-top:12px; border:1px solid #222; border-radius:12px; padding:18px 10px; }
+    .references h2 { font-size:clamp(21px,2.6vw,28px); margin-bottom:14px; }
+    footer { border-top:1px solid #111; padding:24px 20px; font-size:13px; font-weight:400; }
+    .footer-inner { max-width:1160px; margin:auto; display:grid; align-items:center; grid-template-columns:1fr auto 1fr; gap:25px; }
+    footer p { margin:3px 0; }
+    .footer-right { text-align:right; }
+    @media(max-width:760px) {
+      header { position:static; padding-inline:10px; }
+      nav a, nav summary { font-size:13px; padding:8px; }
+      .dropdown { left:auto; right:0; max-width:90vw; z-index:11; }
+      main { padding:15px 16px 28px; }
+      .feature-row { grid-template-columns:minmax(0,420px); justify-content:center; gap:30px; margin-top:30px; padding-bottom:30px; }
+      .feature-row + .feature-row { margin-top:30px; }
+      .feature .description { font-size:17px; }
+      .description p { margin:3px 0 15px; }
+      .topics-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+      .topic { min-height:0; padding:14px 10px; }
+      .topic .photo-link { margin-top:auto; }
+      .topic .topic-description { font-size:15px; }
+      .footer-inner { grid-template-columns:1fr; text-align:center; gap:14px; }
+      .footer-right { text-align:center; }
+    }
+    @media(max-width:480px) {
+      .topics-grid { grid-template-columns:1fr; }
+      .topic .topic-description { min-height:0; margin:10px 0; }
+      .topic .photo-link { margin-top:12px; }
+    }
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="index.html">HEH 25th Photo Album &amp; Journal</a>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="https://www.25thevacuationhospitalww2.com/25th-photo-album">25th Photo Album</a></li>
+      <li><a href="https://www.25thevacuationhospitalww2.com/story-of-the-25th">Story of the 25th</a></li>
+      <li><a href="https://www.25thevacuationhospitalww2.com/jeep-day-trip-photo-album">Jeep Day Trip Album</a></li>
+      <li><a href="https://www.25thevacuationhospitalww2.com/jeep-day-trip-story">Jeep Day Trip Story</a></li>
+      <li><details><summary>Topics</summary><div class="dropdown">
+          <a href="#topics">All topics</a>
+          <a href="https://www.25thevacuationhospitalww2.com/first-3-months">First 3 Months</a><a href="https://www.25thevacuationhospitalww2.com/uss-rochambeau-destination">USS Rochambeau Destination</a><a href="https://www.25thevacuationhospitalww2.com/why-santo-why-the-25th">Why Santo? Why the 25th?</a><a href="https://www.25thevacuationhospitalww2.com/i-could-buy-a-battleship-with-whiskey">“I Could Buy A Battleship With Whiskey”</a><a href="https://www.25thevacuationhospitalww2.com/site-location-of-25th">Site Location of 25th</a><a href="https://www.25thevacuationhospitalww2.com/the-coolidge-incident">“The Coolidge Incident”</a><a href="https://www.25thevacuationhospitalww2.com/upland-santo-tribe-requests-help">Upland Santo Tribe Requests Help</a><a href="https://www.25thevacuationhospitalww2.com/original-oct-1942-staff-of-25th-e-h">Original Oct.1942 Staff of 25th E.H.</a><a href="https://www.25thevacuationhospitalww2.com/post-25th-evacuation-hospital-ww2">Post 25th Evacuation Hospital WW2 Hamiltons</a>
+        </div></details></li>
+      <li><a href="https://www.25thevacuationhospitalww2.com/references">References</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <p class="intro">A remarkable documentation of the WW2 25th Evacuation Hospital with on site photographs and journal entries of Major Dr. Henry Edward Hamilton, start to finish, 1942-1945.</p>
+  <h1>HEH 25th Photo Album &amp; Journal</h1>
+  <section class="feature-row" aria-label="Photo album and history">
+    <article class="feature">
+      <h2>HEH 25th Photo Album</h2>
+      <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/25th-photo-album"><img src="https://static.wixstatic.com/media/3f00e9_d7353d48a3504f10818a012d79a38f54~mv2.jpg/v1/fill/w_420,h_313,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20240202_103430.jpg" alt="Henry Hamilton standing by the 25th Evacuation Hospital sign" width="420" height="313" loading="eager" decoding="async"></a>
+      <a class="button" href="https://www.25thevacuationhospitalww2.com/25th-photo-album">Go To Photo Album</a>
+    </article>
+    <article class="feature">
+      <h2>STORY of the 25th</h2>
+      <div class="description">
+        <p>Not knowing where they would end up….the well prepared, fully staffed, and medically equipped group of army doctors and nurses from the Oak Park area departed to the war.</p>
+        <p>The 25th was destined to become the first forward evacuation hospital of the allied South Pacific offensive. They found themselves in a coconut grove surrounded by jungle in the remote New Hebrides . . .</p>
+      </div>
+      <a class="button" href="https://www.25thevacuationhospitalww2.com/story-of-the-25th">Read The Story</a>
+    </article>
+  </section>
+  <section class="feature-row" aria-label="Jeep day trip">
+    <article class="feature">
+      <h2>Jeep Day Trip Photos</h2>
+      <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/jeep-day-trip-photo-album"><img src="https://static.wixstatic.com/media/3f00e9_c4117932b7604031bdc0161e8cd64d66~mv2.jpg/v1/fill/w_420,h_313,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20240501_082032.jpg" alt="Jeep day trip album photograph" width="420" height="313" loading="lazy" decoding="async"></a>
+      <a class="button" href="https://www.25thevacuationhospitalww2.com/jeep-day-trip-photo-album">Go To Jeep Day Trip Photos</a>
+    </article>
+    <article class="feature">
+      <h2>Jeep Day Trip</h2>
+      <div class="description">
+        <p>To West Defense Camp: past dwellings and village along south channel coast of Santo.</p>
+        <p>&quot;Outposts of 'Civilization'&quot; - Henry Hamilton</p>
+        <p>29Jan1943</p>
+      </div>
+      <a class="button" href="https://www.25thevacuationhospitalww2.com/jeep-day-trip-story">Read About Jeep Day Trip</a>
+    </article>
+  </section>
+  <section id="topics" aria-labelledby="topics-heading">
+    <h2 id="topics-heading">Associated Reading Topics</h2>
+    <div class="topics-grid">
+      <article class="topic">
+        <h3>First 3 Months</h3>
+        <p class="topic-description">Build Up and Site Description Summary</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/first-3-months"><img src="https://static.wixstatic.com/media/3f00e9_1c76cf70122346de823b86ceed9d0f65~mv2.jpg/v1/fill/w_255,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/3f00e9_1c76cf70122346de823b86ceed9d0f65~mv2.jpg" alt="First 3 Months" width="255" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/first-3-months">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>USS Rochambeau Destination</h3>
+        <p class="topic-description">Heading to Aleutian Islands</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/uss-rochambeau-destination"><img src="https://static.wixstatic.com/media/3f00e9_a5e8ab5a89e74c60bc692254825d062f~mv2.png/v1/fill/w_252,h_335,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_0762_PNG.png" alt="USS Rochambeau Destination" width="252" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/uss-rochambeau-destination">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>Why Santo? Why the 25th?</h3>
+        <p class="topic-description">First Forward Evacuation Hospital</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/why-santo-why-the-25th"><img src="https://static.wixstatic.com/media/3f00e9_1907a390e9534b4ca858642028f84568~mv2.jpg/v1/fill/w_252,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20240423_203241.jpg" alt="Why Santo? Why the 25th?" width="252" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/why-santo-why-the-25th">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>“I Could Buy A Battleship With Whiskey”</h3>
+        <p class="topic-description"></p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/i-could-buy-a-battleship-with-whiskey"><img src="https://static.wixstatic.com/media/3f00e9_f2f2acf2a2ea4712a0bcfa980488a90d~mv2.jpg/v1/fill/w_255,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20220302_132529.jpg" alt="“I Could Buy A Battleship With Whiskey”" width="255" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/i-could-buy-a-battleship-with-whiskey">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>Site Location of 25th</h3>
+        <p class="topic-description">“The bombs shook our beds”</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/site-location-of-25th"><img src="https://static.wixstatic.com/media/3f00e9_dbcf88d3ca4848a186ef8cbc09a35fb7~mv2.jpg/v1/fill/w_252,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20240202_122120.jpg" alt="Site Location of 25th" width="252" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/site-location-of-25th">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>“The Coolidge Incident”</h3>
+        <p class="topic-description">25th E.H. Docked at the Same Location One Month Later</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/the-coolidge-incident"><img src="https://static.wixstatic.com/media/3f00e9_5fd87d65148e48aa9ea98f0f417577e4~mv2.jpg/v1/fill/w_252,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/IMG_2034_edited.jpg" alt="“The Coolidge Incident”" width="252" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/the-coolidge-incident">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>Upland Santo Tribe Requests Help</h3>
+        <p class="topic-description"></p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/upland-santo-tribe-requests-help"><img src="https://static.wixstatic.com/media/3f00e9_37c0cc1ef0ef466abb8c644f769abbe8~mv2.jpg/v1/fill/w_255,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20260125_195318.jpg" alt="Upland Santo Tribe Requests Help" width="255" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/upland-santo-tribe-requests-help">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>Original Oct.1942 Staff of 25th E.H.</h3>
+        <p class="topic-description">Nurses and Doctors of the 25th from Oak Park Illinois Region Leaving Oct. 1942</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/original-oct-1942-staff-of-25th-e-h"><img src="https://static.wixstatic.com/media/3f00e9_d110aab1eee349ba87b87843b2a877dc~mv2.jpg/v1/fill/w_252,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20220303_110128.jpg" alt="Original Oct.1942 Staff of 25th E.H." width="252" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/original-oct-1942-staff-of-25th-e-h">Read More</a>
+      </article>
+      <article class="topic">
+        <h3>Post 25th Evacuation Hospital WW2 Hamiltons</h3>
+        <p class="topic-description">Henry, Virginia &amp; Gurdon Jr.</p>
+        <a class="photo-link" href="https://www.25thevacuationhospitalww2.com/post-25th-evacuation-hospital-ww2"><img src="https://static.wixstatic.com/media/3f00e9_9307a038f4d04d6399a04613d2a30633~mv2.jpg/v1/fill/w_252,h_335,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/20210201_101437.jpg" alt="Post 25th Evacuation Hospital WW2 Hamiltons" width="252" height="335" loading="lazy" decoding="async"></a>
+        <a class="button" href="https://www.25thevacuationhospitalww2.com/post-25th-evacuation-hospital-ww2">Read More</a>
+      </article>
+    </div>
+    <article class="references">
+      <h2>References, Additional Information, Credits</h2>
+      <a class="button" href="https://www.25thevacuationhospitalww2.com/references">Read More</a>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div>
+      <p>HEH 25th Photo Album &amp; Journal</p>
+      <p>Start to Finish &nbsp; 1942-1945</p>
+      <p>25th Evacuation Hospital WW2</p>
+      <p>Major Dr. Henry Edward Hamilton</p>
+    </div>
+    <a href="https://www.25thevacuationhospitalww2.com/contact-us">Contact Us</a>
+    <div class="footer-right">
+      <p>Solon, Iowa</p>
+      <p>United States</p>
+      <p>&copy; 2026 Copyright</p>
+      <p><a href="https://www.25thevacuationhospitalww2.com/privacy">Privacy Settings</a></p>
+    </div>
+  </div>
+</footer>
+<script>
+  // Close a dropdown when another opens or when the visitor clicks elsewhere.
+  const menus = document.querySelectorAll('nav details');
+  menus.forEach(menu => menu.addEventListener('toggle', () => {
+    if (menu.open) menus.forEach(other => { if (other !== menu) other.open = false; });
+  }));
+  document.addEventListener('click', event => {
+    menus.forEach(menu => { if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false; });
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') menus.forEach(menu => {
+      if (menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+    });
+  });
+</script>
+</body>
+</html>
